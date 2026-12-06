@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sy Nguyen": {
+      "orcid": "0000-0001-8411-7828"
+    },
+    "Md Sanzid Bin Hossain": {
+      "orcid": "0000-0002-7984-7380"
+    },
+    "Joseph Dranetz": {},
+    "Md Moniruzzaman": {},
+    "Zhaozheng Yin": {},
+    "Hwan Choi": {},
+    "Zhishan Guo": {},
+    "Hannah Lee": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25452/figshare.plus.29328746.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07657-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001346",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001346",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A Wearable Motion Capture Dataset for Gait Analysis Using IMUs and Shank-Mounted Egocentric Cameras",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "807 MB (141 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS Motion conversion of wearable inertial recordings for gait analysis from 10 healthy adults. Data come from 8 Delsys Trigno Avanti IMU sensors (48 channels of 3-axis accelerometer and gyroscope at 100 Hz) across 140 trials of overground, slope, stair, and treadmill walking, totaling about 5.45 hours. The original dataset also includes shank-mounted egocentric camera videos, which remain in the upstream repository.",
+  "methods_description": "Eight Delsys Trigno Avanti IMU sensors recorded 3-axis acceleration and angular velocity (48 channels) at 100 Hz while participants walked overground, on slopes, on stairs, and on a treadmill. Shank-mounted egocentric cameras captured video in parallel. Data were converted from the source HDF5 file (WMCG_dataset.h5) to BIDS Motion format.",
+  "keywords": [
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "gait analysis"
+    },
+    {
+      "term": "inertial measurement unit"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "egocentric camera"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Accelerometry",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D061725"
+    }
+  ],
+  "source_hash": "a9096e4bc5795b4667ab93760084a9a1e746860b848df19fc85a1573c30c300c"
+}
