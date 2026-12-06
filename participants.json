@@ -1,0 +1,35 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "height_m": {
+    "Description": "Participant height",
+    "Units": "m"
+  },
+  "weight_kg": {
+    "Description": "Participant body weight",
+    "Units": "kg"
+  },
+  "leg_length_m": {
+    "Description": "Participant leg length",
+    "Units": "m"
+  },
+  "duration_hours": {
+    "Description": "Total IMU motion recording duration",
+    "Units": "hours"
+  },
+  "n_runs": {
+    "Description": "Number of IMU motion trials"
+  }
+}

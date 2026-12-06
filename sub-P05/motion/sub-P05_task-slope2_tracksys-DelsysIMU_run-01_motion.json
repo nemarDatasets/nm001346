@@ -1,0 +1,12 @@
+{
+  "TaskName": "slope2",
+  "SamplingFrequency": 100.0,
+  "SamplingFrequencyEffective": 100.0,
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti",
+  "RecordingType": "continuous",
+  "TrackedPointsCount": 8,
+  "MotionChannelCount": 48,
+  "ACCELChannelCount": 24,
+  "GYROChannelCount": 24
+}

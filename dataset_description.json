@@ -1,0 +1,30 @@
+{
+  "Name": "A Wearable Motion Capture Dataset for Gait Analysis Using IMUs and Shank-Mounted Egocentric Cameras",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Sy Nguyen",
+    "Md Sanzid Bin Hossain",
+    "Joseph Dranetz",
+    "Md Moniruzzaman",
+    "Zhaozheng Yin",
+    "Hwan Choi",
+    "Zhishan Guo",
+    "Hannah Lee"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the University of Central Florida’s Institutional Review Board (approved IRB number STUDY00002011), and informed written consent was obtained from each participant prior to the experiments. Participants consented both to participation in the study and to the sharing of their de-identified data for research purposes."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25452/figshare.plus.29328746.v2",
+      "URL": "https://doi.org/10.25452/figshare.plus.29328746.v2",
+      "Version": "2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07657-7"
+  ]
+}
