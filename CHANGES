@@ -1,2 +1,6 @@
+1.0.1	2026-12-20
+  - README: state exact counts (10 participants, 140 recordings, 48 channels per recording, 100 Hz, 5.4511 hours), add Events, Directory layout and License sections.
+  - Add LICENSE with the CC-BY-4.0 legal code.
+  - Bump Version to 1.0.1.
 1.0.0	2026-12-15
   - Initial BIDS Motion conversion (10 participants, 140 IMU trials, 5.4511 hours) from doi:10.25452/figshare.plus.29328746.v2.
