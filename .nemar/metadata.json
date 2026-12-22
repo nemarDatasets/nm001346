@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Wearable Motion Capture Dataset for Gait Analysis Using IMUs and Shank-Mounted Egocentric Cameras",
-  "description": "A BIDS Motion conversion of a wearable motion capture dataset for gait analysis. It contains recordings from 8 Delsys Trigno Avanti IMU sensors (accelerometer and gyroscope) worn by 10 healthy adults. Each participant completed 14 gait trials covering overground, slope, stair, and treadmill walking, for 140 trials in total (about 5.45 hours) sampled at 100 Hz. The shank-mounted egocentric camera videos from the original release are not included.",
-  "methods_description": "Ten healthy adults each performed 14 walking trials: overground at several speeds and with obstacles, slope, stair, and treadmill. Eight IMUs were placed at the sternum, sacrum, and left and right thigh, shank and foot. Each IMU recorded 3-axis accelerometer (g) and 3-axis gyroscope (deg/s) data at 100 Hz, giving 48 channels per recording. The data are stored as continuous BIDS Motion time series.",
+  "description": "A BIDS Motion conversion of a wearable motion capture dataset for gait analysis. It contains recordings from 8 Delsys Trigno Avanti IMU sensors (3-axis accelerometer and 3-axis gyroscope, 100 Hz) from 10 healthy adults, each performing 14 gait trials. The trials cover overground, slope, stair and treadmill walking, for 140 recordings and about 5.45 hours of data in total.",
+  "methods_description": "Eight IMU sensors were placed on the sternum, sacrum, and left and right thigh, shank and foot. Each sensor recorded 6 channels (accelerometer in g, gyroscope in deg/s) at 100 Hz, giving 48 channels per recording. Participants walked overground at several speeds and with obstacles, on slopes and stairs, and on a treadmill at several speeds. Recordings are continuous. The shank-mounted egocentric camera videos are not included in this conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,13 @@
   },
   "keywords": [
     {
-      "term": "gait analysis"
+      "term": "motion capture"
     },
     {
       "term": "inertial measurement unit"
     },
     {
-      "term": "motion capture"
+      "term": "gait analysis"
     },
     {
       "term": "wearable sensors"
@@ -40,6 +40,11 @@
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     }
   ],
   "related_identifiers": [
@@ -75,7 +80,8 @@
   "formats": [
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "2a76fb62f2876fa775339765f99f58d3e8ad82b70376093db5402861844f332f"
+  "source_hash": "3ff8b31649bf70504b5eec299ffec48793c7244fe8ac18cb2944b1f7d92230b2"
 }
