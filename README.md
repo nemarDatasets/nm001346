@@ -6,10 +6,10 @@ BIDS Motion (`motion/*_motion.tsv`) conversion of the 8-sensor Delsys Trigno Ava
 
 - **Participants**: 10 healthy adult participants (`sub-P01`..`sub-P10`), 14 recordings each.
 - **Recordings**: 140 gait trials (10 participants x 14 trials), totaling 5.4511 hours (`tracksys-DelsysIMU`).
-  - Overground: 6 trials (`fast`, `normal`, `obstacles`, `round`, `slow`, `vfast`).
+  - Overground: 6 trials (`overgroundfast`, `overgroundnormal`, `overgroundobstacles`, `overgroundround`, `overgroundslow`, `overgroundvfast`).
   - Slope: 2 trials (`slope1`, `slope2`).
   - Stair: 2 trials (`stair1`, `stair2`).
-  - Treadmill: 4 trials (`fast`, `normal`, `slow`, `vfast`).
+  - Treadmill: 4 trials (`treadmillfast`, `treadmillnormal`, `treadmillslow`, `treadmillvfast`).
 - **Channels**: 48 per recording, from 8 IMU sensors x 6 channels each (3-axis accelerometer in `g`, 3-axis gyroscope in `deg/s`). Sensors are placed at the sternum, sacrum, and left and right thigh, shank and foot.
 - **Sampling rate**: 100 Hz (`SamplingFrequency` in every `*_motion.json`).
 - **Recording type**: `continuous` (`RecordingType` in every `*_motion.json`).
