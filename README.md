@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001346-blue)](https://doi.org/10.82901/nemar.nm001346)
+
 # A Wearable Motion Capture Dataset for Gait Analysis Using IMUs and Shank-Mounted Egocentric Cameras
 
 BIDS Motion (`motion/*_motion.tsv`) conversion of the 8-sensor Delsys Trigno Avanti IMU recordings from `WMCG_dataset.h5` in Nguyen et al. (2026), *Scientific Data* (doi:10.1038/s41597-026-07657-7; Figshare+ doi:10.25452/figshare.plus.29328746.v2, CC-BY-4.0).
